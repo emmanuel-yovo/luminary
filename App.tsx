@@ -1,3 +1,4 @@
+
 import React, { useState, useEffect } from 'react';
 import { User, Event, ViewState, Category, Article } from './types';
 import { Button, Badge, Card, Input } from './components/UI';
@@ -335,8 +336,12 @@ export default function App() {
     <div className="min-h-screen bg-slate-50 pb-24 md:pb-0">
       {/* Mobile Header */}
       <div className="md:hidden sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-slate-200 px-4 h-14 flex items-center justify-between">
-        <span className="text-xl font-black bg-clip-text text-transparent bg-gradient-to-r from-primary to-secondary" onClick={() => setView('HOME')}>
-          Luminary.
+        <span 
+          className="text-xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-primary to-secondary" 
+          style={{ fontFamily: '"Lucida Calligraphy", "Brush Script MT", cursive' }}
+          onClick={() => setView('HOME')}
+        >
+          To Vidé
         </span>
         <div className="flex items-center">
             {user ? (
@@ -356,8 +361,12 @@ export default function App() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between items-center h-16">
             <div className="flex items-center gap-8">
-              <span className="text-2xl font-black bg-clip-text text-transparent bg-gradient-to-r from-primary to-secondary cursor-pointer" onClick={() => setView('HOME')}>
-                Luminary.
+              <span 
+                className="text-2xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-primary to-secondary cursor-pointer" 
+                style={{ fontFamily: '"Lucida Calligraphy", "Brush Script MT", cursive' }}
+                onClick={() => setView('HOME')}
+              >
+                To Vidé
               </span>
               <div className="flex space-x-1">
                 <Button variant="ghost" onClick={() => setView('HOME')} className={view === 'HOME' ? 'text-primary bg-indigo-50' : ''}>Accueil</Button>
@@ -494,7 +503,7 @@ export default function App() {
         </button>
         <button onClick={() => user ? setView('PROFILE') : setView('AUTH')} className={`flex-1 flex flex-col items-center justify-center py-3 gap-1 transition-colors ${view === 'PROFILE' ? 'text-primary' : 'text-slate-400'}`}>
           <Icons.User />
-          <span className="text-[10px] font-medium">Moi</span>
+          <span className="text-[10px] font-medium">Menu</span>
         </button>
       </div>
     </div>

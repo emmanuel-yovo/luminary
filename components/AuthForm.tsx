@@ -1,3 +1,4 @@
+
 import React, { useState } from 'react';
 import { Button, Input, Card } from './UI';
 import { User } from '../types';
@@ -38,10 +39,10 @@ export const AuthForm: React.FC<AuthFormProps> = ({ onAuthSuccess }) => {
       <Card className="max-w-md w-full p-8 space-y-8 shadow-2xl border-0">
         <div className="text-center">
           <h2 className="text-3xl font-extrabold text-gray-900">
-            {isLogin ? 'Bon retour parmi nous' : 'Créer un compte'}
+            {isLogin ? 'Bienvenue parmi nous' : 'Créer un compte'}
           </h2>
           <p className="mt-2 text-sm text-gray-600">
-            {isLogin ? 'Connectez-vous pour accéder à votre espace' : 'Rejoignez la communauté Luminary'}
+            {isLogin ? 'Connectez-vous pour accéder à votre espace' : 'Rejoignez la communauté To Vidé'}
           </p>
         </div>
 
